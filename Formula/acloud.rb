@@ -5,21 +5,21 @@
 class Acloud < Formula
   desc "Official CLI for Aruba Cloud — manage cloud resources from the terminal"
   homepage "https://github.com/Arubacloud/acloud-cli"
-  version "1.0.0"
+  version "1.0.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.0/acloud_1.0.0_darwin_amd64.tar.gz"
-      sha256 "b38260f8991e10dd9002a5d88cf05198210d778556aa24972e5cc657ddb4ff5d"
+      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.1/acloud_1.0.1_darwin_amd64.tar.gz"
+      sha256 "fde089bd1e52d15703f3d3c8eb1b7b36c2c436b210971953075b72e586996db9"
 
       define_method(:install) do
         bin.install "acloud"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.0/acloud_1.0.0_darwin_arm64.tar.gz"
-      sha256 "ddb33335b0bdd6ae1515ffe8ce4b5361bf654ae23a0c852fdb05dbceaf46ee95"
+      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.1/acloud_1.0.1_darwin_arm64.tar.gz"
+      sha256 "1ad36e7ae3e9011a8fc691b96009010447d37f62fcaea95fd110a18a2d33c0c2"
 
       define_method(:install) do
         bin.install "acloud"
@@ -29,15 +29,15 @@ class Acloud < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.0/acloud_1.0.0_linux_amd64.tar.gz"
-      sha256 "da59431f1b21f432ae92d3198f0db10d55a6dcc433395614178e8398a44d65ca"
+      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.1/acloud_1.0.1_linux_amd64.tar.gz"
+      sha256 "6d50fd52a3e00d7becb63b3ea147438797ecfe844c9af650766c152060edc60b"
       define_method(:install) do
         bin.install "acloud"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.0/acloud_1.0.0_linux_arm64.tar.gz"
-      sha256 "edb80caba410378248ef7e5fa93008649da3b3313f96e67e1e65a07ae46e6103"
+      url "https://github.com/Arubacloud/acloud-cli/releases/download/v1.0.1/acloud_1.0.1_linux_arm64.tar.gz"
+      sha256 "64825637712442ee970895949a68d5ea699a5d640904aec57a8a3b79bc2cca0b"
       define_method(:install) do
         bin.install "acloud"
       end
